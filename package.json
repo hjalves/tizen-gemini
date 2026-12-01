@@ -1,0 +1,14 @@
+{
+  "name": "tizen-gemini",
+  "version": "1.0.0",
+  "description": "Gemini browser for Samsung Tizen 2.4 TVs, through the gemgate gateway",
+  "private": true,
+  "scripts": {
+    "test": "node test/es5-check.js && node test/url.test.js && node test/ui.test.js",
+    "build": "tools/build.sh"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.0",
+    "playwright-core": "^1.65.1"
+  }
+}
